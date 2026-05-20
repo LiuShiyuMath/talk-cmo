@@ -1,0 +1,4 @@
+# generated prep docs and runtime index live outside the skill dir
+# (~/.claude/talk-cmo/pages/, ~/.claude/talk-cmo/index.jsonl)
+# nothing to ignore in-tree by default, keep this file as an anchor
+.DS_Store
